@@ -2,7 +2,7 @@
 
 Participant: [complete]
 
-Master specification URL: https://github.com/Mettelo/MTL-IND-DA-008-uk-business-survival-analysis (record reviewed commit; use current canonical URL if renamed.)
+Master specification URL: https://github.com/Mettelo/MTL-SOLO-DA-058-uk-business-survival-analysis (record reviewed commit).
 
 Delivery repo/commit/tag/date: [complete] — final tag `v1.0-mettelo-submission`
 
