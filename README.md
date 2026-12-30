@@ -1,4 +1,4 @@
-# MTL-SOLO-DA-008 — UK Business Survival Analysis
+# MTL-SOLO-DA-058 — UK Business Survival Analysis
 
 **Mettelo Solo Project** | Data Analytics | Beginner–Intermediate | 7–10 days | 1 participant
 
@@ -70,8 +70,12 @@ The core solution must be achievable without a required paid API, cloud subscrip
 - [Local build guide](project/LOCAL_BUILD_GUIDE.md)
 - [Data source register](data/SOURCE_REGISTER.md)
 
+## Repository identity
+
+Catalogue ID: `MTL-SOLO-DA-058`. Intended canonical repository name: `MTL-SOLO-DA-058-uk-business-survival-analysis`. Until the GitHub repository is renamed, its current URL remains valid.
+
 ## Solo submission
-This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-DA-008-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
+This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-DA-058-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
 
 ## Scope boundary
 No insolvency prediction, lending decision, business-level data, causal analysis or claims that support programmes will increase survival.
