@@ -1,0 +1,6 @@
+test_id,procedure,expected,actual,evidence_path,status,defect,retest_date
+"T1 Cohort","Inspect selected table for cohort and horizon; simulate mixed cohort row.","Reject incomparable row from ranking.","","","NOT RUN","",""
+"T2 Suppression","Fixture missing/suppressed value.","Retain status; never zero or rank.","","","NOT RUN","",""
+"T3 Spot check","Five source rows and selected comparator.","Exact agreement with source.","","","NOT RUN","",""
+"T4 Percentage points","Example 55% versus 70% comparator.","−15 pp, not −15% relative.","","","NOT RUN","",""
+"T5 Ranked list","Recompute sort and tie-break independently.","Same ranked segments and clear comparator/eligibility.","","","NOT RUN","",""

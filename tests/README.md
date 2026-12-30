@@ -1,7 +1,3 @@
-# Validation tests
+# Testing
 
-Implement or document checks with expected results, actual results and evidence paths:
-- A single consistent cohort and follow-up horizon used; rates not confused with business deaths or insolvencies.
-- At least five values checked against source; revisions and suppressed data handled.
-- Comparator and percentage-point calculations correct; no unweighted aggregation claims.
-- Three priorities trace to observations, with no causal or programme-impact claim.
+Execute T1–T5 defined in [acceptance criteria](../project/ACCEPTANCE_CRITERIA.md). Keep any synthetic logic fixtures explicitly labelled and separate from observed data. Record actual results in [test-results template](../docs/03-validation/test_results.csv), and include reproducible test code or independent checks as appropriate.

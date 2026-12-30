@@ -1,14 +1,7 @@
-# Implementation
+# Implementation and output contract
 
-## Your required work
-Reshape selected workbook into tidy rows; preserve missing/suppressed values and exclude aggregate totals from detail ranking. Check duplicates and numeric parsing.
+`analysis/survival_analysis.py`/notebook or reproducible Power Query/SQL — selected tidy table and gap logic.
 
-Rank eligible segments by published survival percentage and calculate percentage-point gap versus published UK or appropriate comparator. Show denominator where available and flag small cohorts.
+`outputs/survival_comparison.csv`: cohort_year, horizon_years, segment, geography_or_sic, rate_pct, cohort_count_if_available, comparator, comparator_rate_pct, gap_pp, status, review_rank; preserve source sheet/row reference.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
-
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Record exact runnable commands or report refresh instructions, tested versions, inputs, method, output lineage and any deviations. All paths refer to the participant's delivery repository.

@@ -1,27 +1,43 @@
-# Required Deliverables
+# Required Deliverables — D1–D6
 
-## D1 — Source assessment and problem framing
-Complete `docs/01-discovery/README.md` with the problem, stakeholder decision, source provenance, grain, selected scope, field mapping, baseline/metrics and assumptions. Record source snapshot and licence in `data/metadata/SOURCE_MANIFEST.md`.
+Every output must have an executable or editable artefact where relevant, evidence of the result, date and status. Equivalent formats/paths are accepted only with an explicit mapping in the final evidence index. This is a solo assignment; do not add enterprise or team-sized requirements. No completed values in this master are claimed.
+
+| ID | Required output and minimum contents | Requirement / gate |
+|---|---|---|
+| D1 | `data/metadata/SOURCE_MANIFEST.md` + `docs/01-discovery/requirements.md` — workbook vintage, definitions and comparison design. | R1, AC1 |
+| D2 | `analysis/survival_analysis.py`/notebook or reproducible Power Query/SQL — selected tidy table and gap logic. | R2–R3, AC2 |
+| D3 | `outputs/survival_comparison.csv` + two or three charts — rates, gaps and sample/coverage context. | R3–R4, AC3 |
+| D4 | `docs/03-validation/test_results.csv` — 5 source comparisons, eligibility, arithmetic and sorting. | R4, AC4 |
+| D5 | `docs/04-handover/recommendation.md` — three priorities with evidence and next data required. | R5, AC5 |
+| D6 | `submission/FINAL_SUBMISSION.md` and `CONTRIBUTIONS.md` — final commit/tag, all D/AC/T/K evidence, setup commands, reviewer access and assistance declaration. | AC6 |
+
+## D1 — Discovery and source freeze
+Before implementing, record the problem, R1–R5, decision, exact source/file/version, licence/credit, rights exceptions, scope, grain, data types, missing/suppressed rules, original SHA-256 and count/period, selected fields and predeclared metric or evaluation rules. Provide a source manifest and explain deviations. Do not use undocumented alternative data.
 
 ## D2 — Core implementation
-- **D2.1:** Tidy reproducible cohort comparison data and analysis notebook/SQL.
-- **D2.2:** Two or three labelled charts with percentage-point differences.
-- **D2.3:** One-page economic development investigation memo.
+`analysis/survival_analysis.py`/notebook or reproducible Power Query/SQL — selected tidy table and gap logic.
 
-Implementation files go in `src/`, `analysis/` or `outputs/` as appropriate. Preserve reproducible setup/run instructions and configuration in `docs/02-implementation/README.md`. Do not provide screenshots alone where executable code or an editable BI file is relevant.
+`outputs/survival_comparison.csv`: cohort_year, horizon_years, segment, geography_or_sic, rate_pct, cohort_count_if_available, comparator, comparator_rate_pct, gap_pp, status, review_rank; preserve source sheet/row reference.
 
-## D3 — Testing, validation and evidence
-- A single consistent cohort and follow-up horizon used; rates not confused with business deaths or insolvencies.
-- At least five values checked against source; revisions and suppressed data handled.
-- Comparator and percentage-point calculations correct; no unweighted aggregation claims.
-- Three priorities trace to observations, with no causal or programme-impact claim.
+Document actual commands, exact dependency versions, configuration and critical implementation decisions. Keep raw data unchanged. The deliverable must work on normal local equipment and not require paid infrastructure. Include open/refresh instructions for reports.
 
-Place test code or validation queries in `tests/` where appropriate. Document checks, expected vs actual results, pass/fail status, evidence links and limitations in `docs/03-validation/README.md`. Never fabricate results.
+## D3 — Measurable outputs
+`outputs/survival_comparison.csv` + two or three charts — rates, gaps and sample/coverage context.
 
-## D4 — Handover and decision recommendation
-Summarise the answer to: Which three supported segments show weaker survival relative to a stated comparator, and what additional evidence should be collected?
+| Metric | Formula / interpretation | Success target or reporting obligation |
+|---|---|---|
+| K1 — Survival rate | Published percentage at fixed cohort/horizon. | Five cells match source precision exactly. |
+| K2 — Gap | Segment rate − comparator rate, in percentage points. | Independent calculation agrees. |
+| K3 — Eligible coverage | Segments with published comparable rate / considered detail segments. | Report denominator, exclusions and suppressions. |
+| K4 — Review ranking | Rank negative gaps using same comparator; handle ties and small/unknown denominators transparently. | 3 traceable priorities if available; no impact claim. |
 
-Provide a concise decision-focused handover in `docs/04-handover/README.md`: 2–3 supported findings, actions/next questions, known risks, setup and reproducibility instructions. For BI include the native report file if shareable and screenshots/export; for engineering and AI include runnable code and evaluation outputs.
+Every reported metric must include observed result, unit, scope, denominator where applicable, source/implementation evidence and target status. A screenshot without data lineage and a file with no observed output are insufficient.
 
-## D5 — Final individual submission
-Complete `submission/FINAL_SUBMISSION.md`, record meaningful Git history and tag the delivered version. Submit the repository URL with reviewer access.
+## D4 — Validation
+Execute T1–T5 in [acceptance criteria](ACCEPTANCE_CRITERIA.md). Use `docs/03-validation/test_results.csv`; fill actual observations, evidence path, status, defect and retest. Include the independent reconciliation specified by the project. Illustrative fixture: A published 3-year survival rate of 55% against comparator 70% is −15 percentage points. Do not infer that a support scheme caused the gap or call it sector-wide if geography only.
+
+## D5 — Sponsor handover
+Provide a one-page recommendation (approximately 300–500 words) and runbook: 3 concrete findings with numbers/denominators or verified outputs, decision (Select three business-support research priorities based on weaker comparable survival rates; not infer reasons or programme effectiveness.), at least 2 next steps, at least 1 risk/unknown preventing a stronger claim, and actual target achievement/miss. If a target fails, recommend rework or retaining the existing process. Optional 3–5 minute walkthrough; not a prerequisite.
+
+## D6 — Submission
+Complete the final template with Git commit/tag, exact artefact paths, evidence for each D/AC/T/K identifier, cost, actual contribution and any external/AI assistance. Mettelo reviewer access required. No forced perfection or invented results.
