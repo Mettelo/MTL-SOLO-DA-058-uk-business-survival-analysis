@@ -14,6 +14,13 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Amended 2025 reference workbook (849 KB)](https://www.ons.gov.uk/file?uri=%2Fbusinessindustryandtrade%2Fbusiness%2Factivitysizeandlocation%2Fdatasets%2Fbusinessdemographyreferencetable%2Fcurrent%2Fbusinessdemographyexceltables2025.xlsx)
+- [ONS release and previous editions](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable)
+
+
+
 **Dataset:** [ONS Business Demography, UK reference tables, 2025 workbook (or latest comparable archived workbook)](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable).
 
 1. Go to the [ONS Business demography reference table](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable).
